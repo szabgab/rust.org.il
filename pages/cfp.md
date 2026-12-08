@@ -3,7 +3,18 @@ title: Rust in Israel - offer you presentation "Call for proposal"
 description: The Israeli community of people programming in Rust - Call for presentation proposals
 ---
 
-## Regular talks (10-40 min)
+## Online events
+
+We now have online events in Hebrew
+
+* 10-30 min mingling
+* 20-60 min presentation
+* more free chat.
+
+<a class="button is-primary" href="https://github.com/szabgab/rust.org.il/issues">Propose a presentation</a>
+
+
+## Regular talks at in-person events (10-40 min)
 
 In order to propose a presentation for, please open an issue [in our repo](https://github.com/szabgab/rust.org.il/issues).
 
@@ -21,7 +32,7 @@ In order to propose a presentation for, please open an issue [in our repo](https
 
 <a class="button is-primary" href="https://github.com/szabgab/rust.org.il/issues">Propose a presentation</a>
 
-## Lightning talks (up to 5 min)
+## Lightning talks at in-person events (up to 5 min)
 
 In addition to the scheduled presentations we also have "lightning talks". These are short, up to 5 min long presentations.
 Sometimes given without any slides. We don't schedule them up-front. If you show up at our meeting and talk to the
